@@ -1,3 +1,4 @@
+
 <!-- ========== HEADER ========== -->
 <div align="center">
 
@@ -66,19 +67,22 @@
 <div align="center">
 
 <img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
+
 <img src="./metrics.isocalendar.svg" width="100%" alt="Contribution calendar" />
+
 <img src="https://streak-stats.demolab.com/?user=asra-rahimi&hide_border=true&background=1E2A5E&ring=D9B99B&fire=A9805B&currStreakNum=F5EBDD&sideNums=F5EBDD&currStreakLabel=D9B99B&sideLabels=D9B99B&dates=F5EBDD" alt="Streak" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asra-rahimi&theme=nord_dark" width="100%" alt="Profile details" />
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asra-rahimi&theme=nord_dark" alt="Repos per language" />
+
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=asra-rahimi&theme=nord_dark" alt="Commit languages" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=asra-rahimi&bg_color=1E2A5E&color=F5EBDD&line=D9B99B&point=F5EBDD&area=true&area_color=A9805B&hide_border=true" width="100%" alt="Activity graph" />
 
 <img src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake-dark.svg#gh-dark-mode-only" width="100%" alt="Contribution snake" />
-<img src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake.svg#gh-light-mode-only" width="100%" alt="Contribution snake" />
 
-<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contributions" />
+<img src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake.svg#gh-light-mode-only" width="100%" alt="Contribution snake" />
 
 </div>
 
@@ -90,7 +94,7 @@
   <img src="./assets/dev-metrics.svg" width="100%" alt="Development Metrics"/>
 </div>
 
-
+---
 
 ## 🚀 Featured Projects
 
@@ -110,6 +114,7 @@
 _Keep learning. Keep building. Keep growing!_ 🚀
 
 <img src="./assets/wave.svg" width="100%" alt="" />
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=6B4A3A&section=footer" width="100%" alt="footer" />
 
 </div>
