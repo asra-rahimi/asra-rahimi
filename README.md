@@ -84,6 +84,12 @@
 
 ---
 
+<h3 align="center">☕ Development Metrics</h3>
+
+<div align="center">
+  <img src="./assets/dev-metrics.svg" width="100%" alt="Development Metrics"/>
+</div>
+
 
 
 ## 🚀 Featured Projects
