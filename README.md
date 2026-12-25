@@ -68,8 +68,7 @@
 
 <img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
 
-<img src="./metrics.isocalendar.svg" width="100%" alt="Contribution calendar" />
-
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contributions" />
 <img src="https://streak-stats.demolab.com/?user=asra-rahimi&hide_border=true&background=1E2A5E&ring=D9B99B&fire=A9805B&currStreakNum=F5EBDD&sideNums=F5EBDD&currStreakLabel=D9B99B&sideLabels=D9B99B&dates=F5EBDD" alt="Streak" />
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asra-rahimi&theme=nord_dark" width="100%" alt="Profile details" />
