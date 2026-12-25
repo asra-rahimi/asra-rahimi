@@ -1,21 +1,21 @@
+
 name: GitHub Metrics
 
 on:
-  # Refresh metrics every day
   schedule:
     - cron: "17 0 * * *"
-  # Allow manual runs from the Actions tab
   workflow_dispatch:
-  # Refresh after changes to the default branch
   push:
     branches:
       - main
 
+permissions:
+  contents: write
+
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+
     steps:
       - name: Generate GitHub metrics
         uses: lowlighter/metrics@latest
@@ -29,22 +29,29 @@ jobs:
           config_output: svg
           filename: github-metrics.svg
 
-          # Isometric contribution calendar
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-
-          # Languages detected in public repositories
           plugin_languages: yes
           plugin_languages_limit: 8
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
 
-          # Coding habits and activity insights
           plugin_habits: yes
           plugin_habits_facts: yes
           plugin_habits_charts: yes
 
-          # GitHub achievements
           plugin_achievements: yes
           plugin_achievements_display: compact
           plugin_achievements_secrets: yes
+
+      - name: Generate full-year contribution calendar
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: asra-rahimi
+          template: classic
+          base: ""
+          config_timezone: Asia/Tehran
+          config_output: svg
+          filename: metrics.isocalendar.svg
+
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
