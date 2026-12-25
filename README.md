@@ -84,13 +84,7 @@
 
 ---
 
-## ◫ Development Metrics
 
-<div align="center">
-<img src="./assets/dev-metrics.svg" width="100%" alt="Development metrics" />
-</div>
-
----
 
 ## 🚀 Featured Projects
 
