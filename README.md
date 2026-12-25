@@ -1,65 +1,115 @@
+<!-- ========== HEADER ========== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2A49,50:6F4E37,100:D2B48C&height=230&section=header&text=Asra%20Rahimi&fontSize=58&fontColor=F5E9D6&animation=fadeIn&fontAlignY=36&desc=Python%20Backend%20Developer&descSize=22&descAlignY=58" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=1E2A5E&text=Asra%20Rahimi&fontColor=F5EBDD&fontSize=52&fontAlignY=38&desc=Python%20Backend%20Developer&descAlignY=58&descSize=22&descColor=D9B99B&animation=fadeIn" width="100%" alt="Asra Rahimi — Python Backend Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=D2B48C&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Building+APIs+with+Python+%26+FastAPI;Calm+as+a+lake%2C+curious+as+the+sky" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A9805B&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Asra+%F0%9F%91%8B;Computer+Engineering+Student;Building+APIs+with+Python+%26+FastAPI;Open+to+learn.+Open+to+collaborate." alt="typing" />
 
-<a href="mailto:asra.rahimi2006@gmail.com"><img src="https://img.shields.io/badge/Email-6F4E37?style=for-the-badge&logo=gmail&logoColor=F5E9D6" /></a>
-<a href="https://github.com/asra-rahimi?tab=repositories"><img src="https://img.shields.io/badge/Repositories-1B2A49?style=for-the-badge&logo=github&logoColor=F5E9D6" /></a>
+<img src="./assets/wave.svg" width="100%" alt="" />
 
-<img width="100%" src="./assets/wave.svg" />
 </div>
 
-## ✨ About Me
+## 👩‍💻 About Me
 
-- 🎓 Computer Engineering student
-- 🐍 Aspiring **Python Backend Developer**
-- ⚡ Building projects with **FastAPI** and **Django**
-- 🌱 Learning Docker, Linux, PostgreSQL and clean API design
+- 🎓 Computer Engineering student, passionate about **backend development**
+- 🐍 Focused on **Python & FastAPI** — building clean, well-structured REST APIs
+- 🌱 Currently learning: **going deeper in FastAPI, plus PostgreSQL & Docker**
+- 📫 Reach me at: [asra.rahimi2006@gmail.com](mailto:asra.rahimi2006@gmail.com)
 
-## 🛠 Tech Stack
+---
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,postgres,sqlite,git,github,docker,linux,html,css,js&perline=6&theme=dark" />
-</div>
+## 🛠️ Tech Stack
+
+### 🔹 Backend
+![Python](https://img.shields.io/badge/Python-1E2A5E?style=for-the-badge&logo=python&logoColor=F5EBDD)
+![FastAPI](https://img.shields.io/badge/FastAPI-6B4A3A?style=for-the-badge&logo=fastapi&logoColor=F5EBDD)
+![Django](https://img.shields.io/badge/Django-1E2A5E?style=for-the-badge&logo=django&logoColor=F5EBDD)
+![Pydantic](https://img.shields.io/badge/Pydantic-6B4A3A?style=for-the-badge&logo=pydantic&logoColor=F5EBDD)
+![SQLModel](https://img.shields.io/badge/SQLModel-1E2A5E?style=for-the-badge&logoColor=F5EBDD)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-6B4A3A?style=for-the-badge&logoColor=F5EBDD)
+![REST API](https://img.shields.io/badge/REST_API-1E2A5E?style=for-the-badge&logoColor=F5EBDD)
+![CORS](https://img.shields.io/badge/CORS-6B4A3A?style=for-the-badge&logoColor=F5EBDD)
+
+### 🔹 Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2A5E?style=for-the-badge&logo=postgresql&logoColor=F5EBDD)
+![SQLite](https://img.shields.io/badge/SQLite-6B4A3A?style=for-the-badge&logo=sqlite&logoColor=F5EBDD)
+![SQL](https://img.shields.io/badge/SQL-1E2A5E?style=for-the-badge&logoColor=F5EBDD)
+
+### 🔹 Tools & DevOps
+![Git](https://img.shields.io/badge/Git-1E2A5E?style=for-the-badge&logo=git&logoColor=F5EBDD)
+![GitHub](https://img.shields.io/badge/GitHub-6B4A3A?style=for-the-badge&logo=github&logoColor=F5EBDD)
+![Docker](https://img.shields.io/badge/Docker-1E2A5E?style=for-the-badge&logo=docker&logoColor=F5EBDD)
+![Linux](https://img.shields.io/badge/Linux-6B4A3A?style=for-the-badge&logo=linux&logoColor=F5EBDD)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-1E2A5E?style=for-the-badge&logo=ubuntu&logoColor=F5EBDD)
+
+### 🔹 Frontend (basics)
+![HTML5](https://img.shields.io/badge/HTML5-1E2A5E?style=for-the-badge&logo=html5&logoColor=F5EBDD)
+![CSS3](https://img.shields.io/badge/CSS3-6B4A3A?style=for-the-badge&logo=css3&logoColor=F5EBDD)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E2A5E?style=for-the-badge&logo=javascript&logoColor=F5EBDD)
+
+---
+
+## 📈 Learning Progress
 
 | Skill | Level |
-|---|---|
-| Python | Main skill, actively growing |
-| FastAPI | Intermediate |
-| Django | Basic |
-| SQL / PostgreSQL / SQLite | Hands-on |
-| Docker & Linux | Learning |
+|-------|-------|
+| Python | ![](https://img.shields.io/badge/-Intermediate-1E2A5E?style=flat-square) |
+| FastAPI & REST APIs | ![](https://img.shields.io/badge/-Intermediate-1E2A5E?style=flat-square) |
+| Django / SQL / PostgreSQL | ![](https://img.shields.io/badge/-Basic-A9805B?style=flat-square) |
+| Docker / Linux | ![](https://img.shields.io/badge/-Learning-6B4A3A?style=flat-square) |
+| HTML / CSS / JavaScript | ![](https://img.shields.io/badge/-Basic-A9805B?style=flat-square) |
 
-## 🚀 Featured Projects
-
-| Project | About |
-|---|---|
-| [persian-todo-fastapi](https://github.com/asra-rahimi/persian-todo-fastapi) | Persian to-do list with FastAPI + SQLite |
-| [BorrowBetter](https://github.com/asra-rahimi/BorrowBetter) | Team project (fork), Python |
+---
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img width="100%" src="./github-metrics.svg" />
-<img width="100%" src="./metrics.isocalendar.svg" />
-<img src="https://streak-stats.demolab.com/?user=asra-rahimi&hide_border=true&background=1B2A49&ring=D2B48C&fire=D2B48C&currStreakNum=F5E9D6&sideNums=F5E9D6&currStreakLabel=D2B48C&sideLabels=D2B48C&dates=C9B8A0" />
+<img src="./github-metrics.svg" width="100%" alt="GitHub metrics" />
+<img src="./metrics.isocalendar.svg" width="100%" alt="Contribution calendar" />
+<img src="https://streak-stats.demolab.com/?user=asra-rahimi&hide_border=true&background=1E2A5E&ring=D9B99B&fire=A9805B&currStreakNum=F5EBDD&sideNums=F5EBDD&currStreakLabel=D9B99B&sideLabels=D9B99B&dates=F5EBDD" alt="Streak" />
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asra-rahimi&theme=nord_dark" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asra-rahimi&theme=nord_dark" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=asra-rahimi&theme=nord_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=asra-rahimi&theme=nord_dark" width="100%" alt="Profile details" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=asra-rahimi&theme=nord_dark" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=asra-rahimi&theme=nord_dark" alt="Commit languages" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=asra-rahimi&bg_color=1B2A49&color=F5E9D6&line=D2B48C&point=F5E9D6&area=true&area_color=6F4E37&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=asra-rahimi&bg_color=1E2A5E&color=F5EBDD&line=D9B99B&point=F5EBDD&area=true&area_color=A9805B&hide_border=true" width="100%" alt="Activity graph" />
 
-<img width="100%" src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/snake.svg" />
-<img width="100%" src="./profile-3d-contrib/profile-night-view.svg" />
+<img src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake-dark.svg#gh-dark-mode-only" width="100%" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake.svg#gh-light-mode-only" width="100%" alt="Contribution snake" />
+
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contributions" />
+
 </div>
+
+---
 
 ## ◫ Development Metrics
 
 <div align="center">
-<img width="100%" src="./assets/dev-metrics.svg" />
-<img width="100%" src="./assets/wave.svg" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D2B48C,50:6F4E37,100:1B2A49&height=130&section=footer" />
+<img src="./assets/dev-metrics.svg" width="100%" alt="Development metrics" />
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+- **[persian-todo-fastapi](https://github.com/asra-rahimi/persian-todo-fastapi)** — Persian to-do list built with FastAPI + SQLite
+- **[BorrowBetter](https://github.com/ISanaSaki/BorrowBetter)** — team project built collaboratively with Git & GitHub (branches, commits, pull requests)
+- **Django Blog (university project)** — post pages with previous/next navigation
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-asra--rahimi-1E2A5E?style=for-the-badge&logo=github&logoColor=F5EBDD)](https://github.com/asra-rahimi)
+[![Email](https://img.shields.io/badge/Email-Contact-A9805B?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:asra.rahimi2006@gmail.com)
+
+_Keep learning. Keep building. Keep growing!_ 🚀
+
+<img src="./assets/wave.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=6B4A3A&section=footer" width="100%" alt="footer" />
+
 </div>
