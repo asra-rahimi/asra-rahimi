@@ -1,74 +1,78 @@
-<!-- ========== HEADER ========== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=1E2A5E&text=Asra%20Rahimi&fontColor=F5EBDD&fontSize=52&fontAlignY=38&desc=Python%20Backend%20Developer&descAlignY=58&descSize=22&descColor=D9B99B&animation=fadeIn" width="100%" alt="Asra Rahimi — Python Backend Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=1E2A5E&text=Asra%20Rahimi&fontColor=F5EBDD&fontSize=52&fontAlignY=38&desc=Python%20Backend%20Developer&descAlignY=58&descSize=22&descColor=D9B99B&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A9805B&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Asra+%F0%9F%91%8B;Computer+Engineering+Student;Building+APIs+with+Python+%26+FastAPI;Open+to+learn.+Open+to+collaborate." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A9805B&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Asra+%F0%9F%91%8B;Computer+Engineering+Student;Building+APIs+with+Python+%26+FastAPI;Open+to+learn.+Open+to+collaborate." alt="Typing SVG" />
+
+<br/>
+
+**Computer Engineering Student | Python Backend Developer**
+
+[![GitHub](https://img.shields.io/badge/GitHub-asra--rahimi-1E2A5E?style=for-the-badge&logo=github&logoColor=F5EBDD)](https://github.com/asra-rahimi)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-6B4A3A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asra.rahimi2006@gmail.com)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 👩🏻‍💻 About Me
 
-- 🎓 Computer Engineering student, passionate about **backend development**
-- 🐍 Focused on **Python & FastAPI** — building clean, well-structured REST APIs
-- 🌱 Currently learning: **going deeper in FastAPI, plus PostgreSQL & Docker**
-- 📫 Reach me at: [asra.rahimi2006@gmail.com](mailto:asra.rahimi2006@gmail.com)
+Hi! I'm **Asra Rahimi**, a Computer Engineering student interested in backend development and building practical applications with Python.
+
+I enjoy learning how things work behind the scenes, designing APIs, working with databases, and improving my development skills through hands-on projects.
+
+- 🐍 Focused on Python Backend Development
+- ⚡ Working with FastAPI and Django
+- 🗄️ Learning database design and SQL
+- 🐳 Exploring Docker and Linux
+- 🤝 Interested in collaborative projects and open source
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 🔹 Backend
-![Python](https://img.shields.io/badge/Python-1E2A5E?style=for-the-badge&logo=python&logoColor=F5EBDD)
-![FastAPI](https://img.shields.io/badge/FastAPI-6B4A3A?style=for-the-badge&logo=fastapi&logoColor=F5EBDD)
-![Django](https://img.shields.io/badge/Django-1E2A5E?style=for-the-badge&logo=django&logoColor=F5EBDD)
-![Pydantic](https://img.shields.io/badge/Pydantic-6B4A3A?style=for-the-badge&logo=pydantic&logoColor=F5EBDD)
-![SQLModel](https://img.shields.io/badge/SQLModel-1E2A5E?style=for-the-badge&logoColor=F5EBDD)
-![Uvicorn](https://img.shields.io/badge/Uvicorn-6B4A3A?style=for-the-badge&logoColor=F5EBDD)
-![REST API](https://img.shields.io/badge/REST_API-1E2A5E?style=for-the-badge&logoColor=F5EBDD)
-![CORS](https://img.shields.io/badge/CORS-6B4A3A?style=for-the-badge&logoColor=F5EBDD)
+<div align="center">
 
-### 🔹 Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2A5E?style=for-the-badge&logo=postgresql&logoColor=F5EBDD)
-![SQLite](https://img.shields.io/badge/SQLite-6B4A3A?style=for-the-badge&logo=sqlite&logoColor=F5EBDD)
-![SQL](https://img.shields.io/badge/SQL-1E2A5E?style=for-the-badge&logoColor=F5EBDD)
+### Languages
+<img src="https://skillicons.dev/icons?i=python,html,css,js" />
 
-### 🔹 Tools & DevOps
-![Git](https://img.shields.io/badge/Git-6B4A3A?style=for-the-badge&logo=git&logoColor=F5EBDD)
-![GitHub](https://img.shields.io/badge/GitHub-1E2A5E?style=for-the-badge&logo=github&logoColor=F5EBDD)
-![Docker](https://img.shields.io/badge/Docker-6B4A3A?style=for-the-badge&logo=docker&logoColor=F5EBDD)
-![Linux](https://img.shields.io/badge/Linux-1E2A5E?style=for-the-badge&logo=linux&logoColor=F5EBDD)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-6B4A3A?style=for-the-badge&logo=ubuntu&logoColor=F5EBDD)
+### Backend
+<img src="https://skillicons.dev/icons?i=fastapi,django" />
 
-### 🔹 Frontend (basics)
-![HTML5](https://img.shields.io/badge/HTML5-1E2A5E?style=for-the-badge&logo=html5&logoColor=F5EBDD)
-![CSS3](https://img.shields.io/badge/CSS3-6B4A3A?style=for-the-badge&logo=css3&logoColor=F5EBDD)
-![JavaScript](https://img.shields.io/badge/JavaScript-1E2A5E?style=for-the-badge&logo=javascript&logoColor=F5EBDD)
+### Databases
+<img src="https://skillicons.dev/icons?i=postgres,sqlite" />
+
+### Tools & Environment
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,ubuntu,vscode" />
+
+</div>
 
 ---
 
-## 📈 Learning Progress
+## 📚 Current Learning Journey
 
-| Skill | Level |
-|-------|-------|
-| Python | ![](https://img.shields.io/badge/-Intermediate-1E2A5E?style=flat-square) |
-| FastAPI & REST APIs | ![](https://img.shields.io/badge/-Intermediate-1E2A5E?style=flat-square) |
-| Django / SQL / PostgreSQL | ![](https://img.shields.io/badge/-Basic-A9805B?style=flat-square) |
-| Docker / Linux | ![](https://img.shields.io/badge/-Learning-6B4A3A?style=flat-square) |
-| HTML / CSS / JavaScript | ![](https://img.shields.io/badge/-Basic-A9805B?style=flat-square) |
+| Technology | Level |
+|---|---|
+| Python | Intermediate |
+| FastAPI & REST APIs | Intermediate |
+| Django | Basic |
+| SQL & PostgreSQL | Basic |
+| Docker & Linux | Learning |
+| HTML, CSS & JavaScript | Basic |
+
+**Currently focusing on:**
+- Building better REST APIs with FastAPI
+- Improving PostgreSQL and SQL skills
+- Learning Docker and containerization
+- Writing cleaner and more maintainable code
 
 ---
 
-## 🐍 Contribution Snake
+## 📊 GitHub Metrics
 
 <div align="center">
 
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake-dark.svg#gh-dark-mode-only" />
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake.svg#gh-light-mode-only" />
-
-<br/>
+<img src="./metrics.svg" width="100%" alt="GitHub Metrics" />
 
 </div>
 
@@ -76,23 +80,54 @@
 
 ## 🚀 Featured Projects
 
-- **[BorrowBetter](https://github.com/ISanaSaki/BorrowBetter)** — team project built collaboratively with Git & GitHub (branches, commits, pull requests)
-- **Django Blog (university project)** — post pages with previous/next navigation
+### [BorrowBetter](https://github.com/ISanaSaki/BorrowBetter)
 
+A collaborative project developed with a team.
+
+**What I practiced:**
+- Working with Git and GitHub
+- Branch-based development
+- Commits and Pull Requests
+- Team collaboration
+
+### Django Blog
+
+A university project built with Django.
+
+**Features:**
+- Blog post pages
+- Navigation between previous and next posts
+- Django fundamentals and backend development practice
 
 ---
 
-## 🤝 Connect With Me
+## 🐍 Contribution Activity
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-asra--rahimi-1E2A5E?style=for-the-badge&logo=github&logoColor=F5EBDD)](https://github.com/asra-rahimi)
-[![Email](https://img.shields.io/badge/Email-Contact-A9805B?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:asra.rahimi2006@gmail.com)
+<img src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake-dark.svg#gh-dark-mode-only" width="100%" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/asra-rahimi/asra-rahimi/output/github-snake.svg#gh-light-mode-only" width="100%" alt="GitHub Contribution Snake" />
 
-<br/>
+</div>
 
-_Keep learning. Keep building. Keep growing!_ 🚀
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=6B4A3A&section=footer" width="100%" alt="footer" />
+## 📫 Let's Connect
+
+<div align="center">
+
+<a href="mailto:asra.rahimi2006@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-6B4A3A?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/asra-rahimi">
+<img src="https://img.shields.io/badge/GitHub-1E2A5E?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+*“Consistency turns small steps into remarkable progress.”*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=6B4A3A&section=footer" width="100%" />
 
 </div>
