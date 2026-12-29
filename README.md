@@ -2,7 +2,7 @@
 <!-- ========== HEADER ========== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=1E2A5E&text=Asra%20Rahimi&fontColor=F5EBDD&fontSize=52&fontAlignY=38&desc=Python%20Backend%20Developer&descAlignY=58&descSize=22&descColor=D9B99B&animation=fadeIn" width="100%" alt="Asra Rahimi — Python Backend Developer" />
+<img src="header.png" width="100%" alt="Asra Rahimi - Python Web Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A9805B&center=true&vCenter=true&width=640&lines=Hi+there!+I'm+Asra+%F0%9F%91%8B;Computer+Engineering+Student;Building+APIs+with+Python+%26+FastAPI;Open+to+learn.+Open+to+collaborate." alt="typing" />
 
@@ -12,13 +12,12 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 Computer Engineering student, passionate about **backend development**
-- 🐍 Focused on **Python & FastAPI** — building clean, well-structured REST APIs
-- 🌱 Currently learning: **going deeper in FastAPI, plus PostgreSQL & Docker**
+- 🎓 Computer Engineering student who enjoys turning ideas into real web applications
+- 🐍 **Python Web Developer** with a focus on backend, building clean REST APIs with **FastAPI**
+- 🌱 Currently going deeper into **FastAPI, PostgreSQL & Docker**
 - 📫 Reach me at: [asra.rahimi2006@gmail.com](mailto:asra.rahimi2006@gmail.com)
 
 ---
-
 ## 🛠️ Tech Stack
 
 ### 🔹 Backend
