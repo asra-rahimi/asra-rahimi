@@ -23,51 +23,75 @@
 
       
         <text x="35" y="130" fill="#F1E8DA" font-size="13">
-          HTML
+          TypeScript
         </text>
         <rect x="160" y="118" width="250" height="9"
           rx="4" fill="#263D55"/>
-        <rect x="160" y="118" width="159.2" height="9"
+        <rect x="160" y="118" width="110.5" height="9"
           rx="4" fill="#795640"/>
         <text x="430" y="130" fill="#C49A72"
           font-size="12" text-anchor="end">
-          63.7%
+          44.2%
         </text>
         
         <text x="35" y="159" fill="#F1E8DA" font-size="13">
-          Python
+          HTML
         </text>
         <rect x="160" y="147" width="250" height="9"
           rx="4" fill="#263D55"/>
-        <rect x="160" y="147" width="46.0" height="9"
+        <rect x="160" y="147" width="80.3" height="9"
           rx="4" fill="#795640"/>
         <text x="430" y="159" fill="#C49A72"
           font-size="12" text-anchor="end">
-          18.4%
+          32.1%
         </text>
         
         <text x="35" y="188" fill="#F1E8DA" font-size="13">
-          JavaScript
+          Python
         </text>
         <rect x="160" y="176" width="250" height="9"
           rx="4" fill="#263D55"/>
-        <rect x="160" y="176" width="38.1" height="9"
+        <rect x="160" y="176" width="32.0" height="9"
           rx="4" fill="#795640"/>
         <text x="430" y="188" fill="#C49A72"
           font-size="12" text-anchor="end">
-          15.2%
+          12.8%
         </text>
         
         <text x="35" y="217" fill="#F1E8DA" font-size="13">
-          CSS
+          JavaScript
         </text>
         <rect x="160" y="205" width="250" height="9"
           rx="4" fill="#263D55"/>
-        <rect x="160" y="205" width="6.7" height="9"
+        <rect x="160" y="205" width="19.5" height="9"
           rx="4" fill="#795640"/>
         <text x="430" y="217" fill="#C49A72"
           font-size="12" text-anchor="end">
-          2.7%
+          7.8%
+        </text>
+        
+        <text x="35" y="246" fill="#F1E8DA" font-size="13">
+          CSS
+        </text>
+        <rect x="160" y="234" width="250" height="9"
+          rx="4" fill="#263D55"/>
+        <rect x="160" y="234" width="5.1" height="9"
+          rx="4" fill="#795640"/>
+        <text x="430" y="246" fill="#C49A72"
+          font-size="12" text-anchor="end">
+          2.0%
+        </text>
+        
+        <text x="35" y="275" fill="#F1E8DA" font-size="13">
+          PLpgSQL
+        </text>
+        <rect x="160" y="263" width="250" height="9"
+          rx="4" fill="#263D55"/>
+        <rect x="160" y="263" width="2.6" height="9"
+          rx="4" fill="#795640"/>
+        <text x="430" y="275" fill="#C49A72"
+          font-size="12" text-anchor="end">
+          1.0%
         </text>
         
 
@@ -79,7 +103,7 @@
       </text>
       <text x="530" y="155" fill="#F1E8DA"
         font-size="25" font-weight="bold">
-        4
+        5
       </text>
 
       <text x="530" y="185" fill="#C49A72" font-size="12">
